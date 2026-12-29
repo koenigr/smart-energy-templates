@@ -26,3 +26,44 @@ Do the groundwork before the event, so that hackathon time goes into the idea in
 - Keep it small and simple
 - Every template has a short README with setup steps
 - No secrets or API keys in the repo
+
+## Preparation todo
+
+### Basics
+- [ ] Power vs. energy, load profiles, self-consumption, peak shaving
+- [ ] Demand response and flexibility
+- [ ] §14a EnWG and dynamic tariffs
+- [ ] Smart meter gateway and market roles
+- [ ] Security and privacy of energy data
+
+### Protocols and tools
+- [ ] MQTT, REST/JSON
+- [ ] Modbus with a simulated inverter or meter
+- [ ] Overview: EEBUS, OCPP, SunSpec, Matter
+- [ ] Try evcc, OpenEMS, Home Assistant
+- [ ] Node-RED, InfluxDB, Grafana, Docker
+- [ ] Python: pandas, scikit-learn, pvlib
+
+### Data
+- [ ] SMARD
+- [ ] ENTSO-E Transparency Platform
+- [ ] Open-Meteo
+
+### Templates
+- [ ] MQTT → InfluxDB → Grafana with simulated data
+- [ ] Modbus reader
+- [ ] Simple optimizer (charge when prices are low)
+
+## Likely hackathon challenges
+
+- [ ] **PV and load forecasting** (pvlib, LightGBM, baseline comparison)
+- [ ] **Smart charging and heat pump scheduling** (PuLP, cvxpy, model predictive control)
+- [ ] **§14a power limitation** (split a limit between devices, fail-safe behavior)
+- [ ] **Neighborhood grid congestion** (pandapower)
+- [ ] **Energy sharing and communities** (allocation, billing, fairness)
+- [ ] **Virtual power plant** (coordinate many batteries)
+- [ ] **Device disaggregation / NILM** (signal processing, ML)
+- [ ] **Anomaly detection** (PV faults, standby waste, heat pump failures)
+- [ ] **Energy IoT security** (Modbus, MQTT, manipulated commands)
+- [ ] **Edge AI** (TensorFlow Lite Micro, STM32Cube.AI)
+- [ ] **Energy assistant** (LLM on real consumption data)
