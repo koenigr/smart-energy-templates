@@ -6,7 +6,7 @@
 
 ## 1. Programmierung und Datenverarbeitung
 
-- [ ] Python-Grundlagen auffrischen
+- [x] Python-Grundlagen auffrischen
 - [ ] NumPy
 - [ ] Pandas
 - [ ] Jupyter Notebook
