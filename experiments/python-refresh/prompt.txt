@@ -5,9 +5,6 @@ I am refreshing Python fundamentals.
 I have previous programming experience with C and C++.
 My goal is to use Python for data analysis, data processing and API integration.
 
-Task requirements:
-[Tasks]
-
 Please check:
 - Does my implementation meet all requirements?
 - Is the code correct?
