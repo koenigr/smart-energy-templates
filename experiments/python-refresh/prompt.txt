@@ -1,0 +1,24 @@
+Review the Python code in basics/[...]
+
+Context:
+I am refreshing Python fundamentals.
+I have previous programming experience with C and C++.
+My goal is to use Python for data analysis, data processing and API integration.
+
+Task requirements:
+[Tasks]
+
+Please check:
+- Does my implementation meet all requirements?
+- Is the code correct?
+- Am I using Python conventions correctly?
+- Are there more idiomatic Python approaches?
+- Are there potential pitfalls I should know about?
+
+Explain your feedback, especially where Python differs from C and C++.
+
+Important:
+- Do not modify any files.
+- Do not rewrite my code.
+- Do not simply provide an alternative solution.
+- Focus on helping me understand and improve my own implementation.
