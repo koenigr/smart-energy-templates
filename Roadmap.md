@@ -9,7 +9,7 @@
 - [x] Python-Grundlagen auffrischen
 - [x] NumPy
 - [ ] Pandas
-- [ ] Jupyter Notebook
+- [x] Jupyter Notebook --> Google Colab
 - [ ] CSV- und JSON-Verarbeitung
 - [ ] Datenanalyse und statistische Grundlagen
 - [ ] Zeitreihen analysieren
