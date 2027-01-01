@@ -35,8 +35,8 @@ def validate_temperature(value):
 		float(value)
 	except (ValueError, TypeError):
 		raise ValueError("Temperature must be a number")
-		
-	if value < -273.25:
+
+	if float(value) < -273.15:
 		raise ValueError("Not a valid temperature")
 
 validate_temperature(20)
