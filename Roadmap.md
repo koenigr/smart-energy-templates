@@ -7,7 +7,7 @@
 ## 1. Programmierung und Datenverarbeitung
 
 - [x] Python-Grundlagen auffrischen
-- [ ] NumPy
+- [x] NumPy
 - [ ] Pandas
 - [ ] Jupyter Notebook
 - [ ] CSV- und JSON-Verarbeitung
